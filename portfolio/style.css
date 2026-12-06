@@ -146,6 +146,20 @@ html{scroll-behavior:smooth;}
 .note-list li{position:relative;padding-left:17px;}
 .note-list li+li{margin-top:5px;}
 .note-list li::before{content:"・";position:absolute;left:2px;color:var(--pink-deep);font-weight:700;}
+.island{margin-top:44px;background:#fbfaf6;border-top:8px solid var(--pink);padding:34px 36px 32px;box-shadow:0 14px 24px -18px rgba(40,30,20,.45);text-align:center;}
+.island .eyebrow{display:block;}
+.island-title{font-size:26px;letter-spacing:.08em;margin-top:6px;}
+.island-lead{max-width:640px;margin:14px auto 0;font-size:14px;line-height:2;text-align:left;}
+.island-lead strong{background:linear-gradient(transparent 62%,rgba(231,149,189,.5) 62%);}
+.island-price{margin-top:16px;font-size:20px;font-weight:700;color:#a8467a;}
+.island-price .num{font-size:48px;font-family:var(--f-head);font-weight:800;}
+.island .cmp-wrap{max-width:640px;margin:18px auto 0;}
+.cmp--island thead th:first-child{width:24%;}
+.cmp--island .c-isl{background:rgba(231,149,189,.2);font-weight:700;}
+.cmp--island thead .c-isl{background:#e795bd;}
+.cmp--island td{font-size:13px;}
+.island-note{margin-top:16px;font-size:13px;line-height:1.9;color:var(--gray);}
+.island-btn{display:inline-block;margin-top:18px;padding:13px 34px;}
 .tier-btn{margin-top:auto;display:block;text-align:center;background:#a8467a;color:#fff;font-size:13.5px;font-weight:700;padding:13px 10px;border-radius:999px;transition:background .25s ease,transform .25s ease;}
 .tier .acc:last-of-type{margin-bottom:18px;}
 .tier-btn:hover{background:#8f3766;transform:translateY(-2px);}
@@ -453,4 +467,12 @@ html{scroll-behavior:smooth;}
 }
 @media (max-width:380px){
   .doc thead th{font-size:9px;letter-spacing:-.05em;padding-left:1px;padding-right:1px;}
+}
+@media (max-width:700px){
+  .island{padding:28px 14px 26px;margin-top:34px;}
+  .island-lead{font-size:13px;}
+  .island-price .num{font-size:42px;}
+  .cmp--island td{font-size:11.5px;white-space:normal;}
+  .cmp--island thead th{font-size:11px;}
+  .island-btn{display:block;padding:13px 10px;}
 }
