@@ -153,6 +153,7 @@ html{scroll-behavior:smooth;}
 .island-lead strong{background:linear-gradient(transparent 62%,rgba(231,149,189,.5) 62%);}
 .island-price{margin-top:16px;font-size:20px;font-weight:700;color:#a8467a;}
 .island-price .num{font-size:48px;font-family:var(--f-head);font-weight:800;}
+.island-price small{display:block;margin-top:4px;font-size:13px;font-weight:500;color:var(--gray);}
 .island .cmp-wrap{max-width:640px;margin:18px auto 0;}
 .cmp--island thead th:first-child{width:24%;}
 .cmp--island .c-isl{background:rgba(231,149,189,.2);font-weight:700;}
