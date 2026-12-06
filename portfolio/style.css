@@ -151,7 +151,7 @@ html{scroll-behavior:smooth;}
 .island-title{font-size:26px;letter-spacing:.08em;margin-top:6px;}
 .island-lead{max-width:640px;margin:14px auto 0;font-size:14px;line-height:2;text-align:left;}
 .island-lead strong{background:linear-gradient(transparent 62%,rgba(231,149,189,.5) 62%);}
-.island-price{margin-top:16px;font-size:20px;font-weight:700;color:#a8467a;}
+.island-price{margin-top:16px;font-size:18px;font-weight:700;color:#a8467a;line-height:1.5;}
 .island-price .num{font-size:48px;font-family:var(--f-head);font-weight:800;}
 .island-price small{display:block;margin-top:4px;font-size:13px;font-weight:500;color:var(--gray);}
 .island .cmp-wrap{max-width:640px;margin:18px auto 0;}
