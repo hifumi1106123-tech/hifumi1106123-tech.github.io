@@ -22,7 +22,7 @@ a{color:inherit;text-decoration:none;}
 .slide{background:var(--paper) var(--noise);position:relative;overflow:hidden;}
 
 /* ============ 最初のごあいさつ ============ */
-.hello{padding:30px 24px 26px;text-align:center;}
+.hello{padding:30px 24px 18px;text-align:center;}
 .hello-script{font-family:var(--f-script);color:var(--pink);font-size:52px;line-height:1.1;transform:rotate(-5deg);}
 .hello-what{display:inline-block;margin-top:8px;padding:6px 24px;border-radius:999px;background:#a8467a;color:#fff;font-weight:700;font-size:21px;line-height:1.6;word-break:keep-all;}
 .hello-works{margin-top:14px;}
@@ -39,7 +39,7 @@ a{color:inherit;text-decoration:none;}
 .hello-br{display:none;}
 .hello-note{margin-top:16px;font-size:11px;color:var(--gray);word-break:keep-all;overflow-wrap:anywhere;}
 @media (max-width:700px){
-  .hello{padding:24px 14px 22px;}
+  .hello{padding:24px 14px 14px;}
   .hello-script{font-size:42px;}
   .hello-what{font-size:16.5px;padding:5px 16px;}
   .hello-works a{font-size:12.5px;padding:7px 18px;}
@@ -54,7 +54,7 @@ a{color:inherit;text-decoration:none;}
 }
 
 /* ============ 表紙 ============ */
-.cover{container-type:inline-size;aspect-ratio:16/9;width:62%;justify-self:center;}
+.cover{container-type:inline-size;aspect-ratio:16/9;width:62%;margin:0 auto;position:relative;overflow:hidden;}
 .big{position:absolute;font-family:var(--f-script);color:var(--pink);line-height:1;white-space:nowrap;}
 .big.back{z-index:1;left:50%;top:10cqw;font-size:20cqw;transform:translateX(-50%) rotate(-5deg);}
 .big.front{z-index:3;right:2cqw;bottom:1.5cqw;font-size:19cqw;transform:rotate(-5deg);opacity:.86;}
