@@ -24,7 +24,11 @@ a{color:inherit;text-decoration:none;}
 /* ============ 最初のごあいさつ ============ */
 .hello{padding:30px 24px 26px;text-align:center;}
 .hello-script{font-family:var(--f-script);color:var(--pink);font-size:52px;line-height:1.1;transform:rotate(-5deg);}
-.hello-title{margin-top:6px;font-family:var(--f-hand-jp);font-weight:400;font-size:28px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;}
+.hello-what{display:inline-block;margin-top:8px;padding:6px 24px;border-radius:999px;background:#a8467a;color:#fff;font-weight:700;font-size:21px;line-height:1.6;word-break:keep-all;}
+.hello-works{margin-top:14px;}
+.hello-works a{display:inline-block;padding:8px 22px;border:2px solid var(--pink-deep);border-radius:999px;background:#fbfaf6;color:#8f3766;font-weight:700;font-size:13.5px;text-decoration:none;}
+.hello-works a:hover,.hello-works a:focus-visible{background:#a8467a;border-color:#a8467a;color:#fff;}
+.hello-title{margin-top:12px;font-family:var(--f-hand-jp);font-weight:400;font-size:28px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;}
 .hello-text{margin-top:12px;font-size:14px;line-height:2;word-break:keep-all;overflow-wrap:anywhere;}
 .hello-stickers{list-style:none;display:flex;justify-content:center;gap:18px;margin-top:20px;}
 .hello-stickers li{width:128px;height:128px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f6d5e4;transform:rotate(-6deg);box-shadow:0 8px 14px -10px rgba(120,50,90,.6);}
@@ -37,6 +41,8 @@ a{color:inherit;text-decoration:none;}
 @media (max-width:700px){
   .hello{padding:24px 14px 22px;}
   .hello-script{font-size:42px;}
+  .hello-what{font-size:16.5px;padding:5px 16px;}
+  .hello-works a{font-size:12.5px;padding:7px 18px;}
   .hello-title{font-size:20px;}
   .hello-br{display:inline;}
   .hello-text{font-size:12.5px;}
@@ -48,7 +54,7 @@ a{color:inherit;text-decoration:none;}
 }
 
 /* ============ 表紙 ============ */
-.cover{container-type:inline-size;aspect-ratio:16/9;}
+.cover{container-type:inline-size;aspect-ratio:16/9;width:62%;justify-self:center;}
 .big{position:absolute;font-family:var(--f-script);color:var(--pink);line-height:1;white-space:nowrap;}
 .big.back{z-index:1;left:50%;top:10cqw;font-size:20cqw;transform:translateX(-50%) rotate(-5deg);}
 .big.front{z-index:3;right:2cqw;bottom:1.5cqw;font-size:19cqw;transform:rotate(-5deg);opacity:.86;}
@@ -374,7 +380,7 @@ html{scroll-behavior:smooth;}
 /* ============ スマートフォン ============ */
 @media (max-width:700px){
   .board{padding:14px;gap:16px;}
-  .cover{aspect-ratio:4/5;}
+  .cover{aspect-ratio:4/5;width:72%;}
   .big.back{top:29cqw;font-size:20.5cqw;}
   .big.front{right:auto;left:49%;bottom:11cqw;font-size:26cqw;transform:translateX(-50%) rotate(-5deg);}
   .person{height:80%;}
