@@ -21,6 +21,32 @@ a{color:inherit;text-decoration:none;}
 .board{max-width:1120px;margin:0 auto;padding:36px 32px;display:grid;gap:34px;}
 .slide{background:var(--paper) var(--noise);position:relative;overflow:hidden;}
 
+/* ============ 最初のごあいさつ ============ */
+.hello{padding:30px 24px 26px;text-align:center;}
+.hello-script{font-family:var(--f-script);color:var(--pink);font-size:52px;line-height:1.1;transform:rotate(-5deg);}
+.hello-title{margin-top:6px;font-family:var(--f-hand-jp);font-weight:400;font-size:28px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;}
+.hello-text{margin-top:12px;font-size:14px;line-height:2;word-break:keep-all;overflow-wrap:anywhere;}
+.hello-stickers{list-style:none;display:flex;justify-content:center;gap:18px;margin-top:20px;}
+.hello-stickers li{width:128px;height:128px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f6d5e4;transform:rotate(-6deg);box-shadow:0 8px 14px -10px rgba(120,50,90,.6);}
+.hello-stickers li:nth-child(2){background:var(--pink);transform:rotate(4deg);}
+.hello-stickers li:nth-child(3){background:#fbfaf6;border:2px dashed var(--pink-deep);transform:rotate(-3deg);}
+.hello-stickers span{font-size:11.5px;font-weight:700;}
+.hello-stickers strong{margin-top:2px;font-family:var(--f-hand-jp);font-weight:400;font-size:23px;line-height:1.3;white-space:nowrap;}
+.hello-br{display:none;}
+.hello-note{margin-top:16px;font-size:11px;color:var(--gray);word-break:keep-all;overflow-wrap:anywhere;}
+@media (max-width:700px){
+  .hello{padding:24px 14px 22px;}
+  .hello-script{font-size:42px;}
+  .hello-title{font-size:20px;}
+  .hello-br{display:inline;}
+  .hello-text{font-size:12.5px;}
+  .hello-stickers{gap:8px;margin-top:16px;}
+  .hello-stickers li{width:96px;height:96px;}
+  .hello-stickers span{font-size:9.5px;}
+  .hello-stickers strong{font-size:17px;}
+  .hello-note{font-size:10px;}
+}
+
 /* ============ 表紙 ============ */
 .cover{container-type:inline-size;aspect-ratio:16/9;}
 .big{position:absolute;font-family:var(--f-script);color:var(--pink);line-height:1;white-space:nowrap;}
