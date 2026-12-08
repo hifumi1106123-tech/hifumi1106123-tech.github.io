@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hifumi1106123-tech.github.io/sitemap.xml
