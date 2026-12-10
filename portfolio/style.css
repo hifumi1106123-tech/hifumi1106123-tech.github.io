@@ -695,3 +695,21 @@ section[id],details[id]{scroll-margin-top:12px;}
 .board .kinds li{padding:3px 11px;margin:0;background:rgba(231,149,189,.22);font-size:12px;font-weight:700;}
 .kinds li::before{display:none!important;}
 @media (max-width:700px){.to{grid-template-columns:minmax(0,1fr);}.to-addr{font-size:15px;}}
+
+/* スタート期間（12月・1月）のご案内 */
+.fv-start{margin-top:8px;font-size:13px;font-weight:700;line-height:1.6;}
+.fv-start i{font-style:normal;background:#a8467a;color:#fff;font-size:11px;letter-spacing:.1em;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:1px;}
+.start{background:#2b2826;color:#f3efe6;border-top:10px solid var(--pink);padding:22px 18px 24px;text-align:center;max-width:620px;margin:6px auto 26px;box-shadow:0 14px 24px -18px rgba(40,30,20,.5);}
+.start-tag{font-size:12px;font-weight:700;letter-spacing:.14em;color:#f6d5e4;}
+.start-main{margin-top:10px;font-size:17px;font-weight:700;}
+.start-main b,.start-cap b{font-family:var(--f-head);font-weight:800;color:var(--pink);letter-spacing:-.02em;}
+.start-main b{font-size:52px;margin:0 3px;}
+.start-cap{margin-top:12px;padding-top:12px;border-top:2px dashed rgba(243,239,230,.35);font-size:15px;font-weight:700;}
+.start-cap b{font-size:30px;margin:0 2px;}
+.start-note{margin-top:12px;font-size:12px;line-height:1.9;color:#d9d2c6;text-align:left;}
+.start .btn-main{margin-top:14px;}
+@media (max-width:700px){.fv-start{font-size:12.5px;}.start-main b{font-size:46px;}}
+.start-main,.start-cap{white-space:nowrap;}
+.start-main{font-size:16px;}.start-main b{font-size:44px;}
+.start-cap{line-height:1.5;}
+@media (max-width:700px){.start-main b{font-size:42px;}}
