@@ -42,7 +42,7 @@ def main():
     cards = [card(w, i + 1) for i, w in enumerate(works)]
     out = '  <div class="grid">\n' + "\n".join(cards[:FIRST]) + "  </div>\n"
     if len(cards) > FIRST:
-        out += (f'  <details class="more-works"><summary>ほかの{len(cards) - FIRST}件の制作実績を見る</summary>\n'
+        out += (f'  <details class="more-works"><summary>ほかの{len(cards) - FIRST}件も見る</summary>\n'
                 '  <div class="grid">\n' + "\n".join(cards[FIRST:]) + "  </div>\n  </details>\n")
     path = os.path.join(HERE, "index.html")
     html = open(path, encoding="utf-8").read()
