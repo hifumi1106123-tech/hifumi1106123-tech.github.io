@@ -844,6 +844,8 @@ gtag('config','G-GSB5PVW1YF');
   function setupSound() {
     var A = window.AudioContext || window.webkitAudioContext;
     if (!A) return false;
+    // iPhoneのマナーモードでも音が鳴るようにする（iOS 17以降）
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
     if (!ac) {
       ac = new A();
       noise = ac.createBuffer(1, Math.floor(ac.sampleRate * 0.05), ac.sampleRate);
